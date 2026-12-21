@@ -19,4 +19,3 @@ SARNSL 是自定义源码可见许可证。有偿分发限制使它不属于 OSI
 ## SARNSL-A 1.0
 
 新增排除 Anthropic 的独立变体，原 SARNSL 1.0 正文保持不变。参阅 [SARNSL-A 1.0](variants/SARNSL-A-1.0/README.md)。此变体属于自定义源码可见许可，不属于 OSI 认可的开源许可。
-
